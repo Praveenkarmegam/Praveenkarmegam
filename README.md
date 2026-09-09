@@ -167,7 +167,7 @@ I continuously enhance my technical skills through professional learning in **AI
 ### 🤖 Artificial Intelligence & Machine Learning
 
 **GUVI — Artificial Intelligence and Machine Learning Course**
-📅 July 2025 · [🔗 Verify Certificate](https://www.guvi.in/verify-certificate?id=27w6441zV18U3Pu3j8)
+📅 July 2026 · [🔗 Verify Certificate](https://www.guvi.in/verify-certificate?id=27w6441zV18U3Pu3j8)
 
 ### 💻 Full Stack Development
 
