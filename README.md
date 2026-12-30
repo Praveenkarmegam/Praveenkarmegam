@@ -28,7 +28,7 @@ AI Engineer • Machine Learning Engineer • Generative AI • Agentic AI
 
 🚀 Currently focused on becoming a strong **AI Engineer / ML Engineer** by building scalable, production-oriented AI applications.
 
-🌐 **Portfolio:** [kpraveen.netlify.app](https://kpraveen.netlify.app)
+🌐 **Portfolio:** [kpraveen.vercel.app](https://kpraveen.vercel.app)
 
 <br clear="right"/>
 
@@ -212,7 +212,7 @@ I continuously enhance my technical skills through professional learning in **AI
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://kpraveen.netlify.app">
+<a href="https://kpraveen.vercel.app">
 <img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
